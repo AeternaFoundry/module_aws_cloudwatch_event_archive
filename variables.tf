@@ -27,7 +27,7 @@ EOT
         v.kms_key_identifier == null || ((length(v.kms_key_identifier) >= 0 && length(v.kms_key_identifier) <= 2048) && (can(regex("^[a-zA-Z0-9_\\-/:]*$", v.kms_key_identifier))))
       )
     ])
-    error_message = "all of: must be between 0 and 2048 characters"
+    error_message = "all of: must be between 0 and 2048 characters; must match ^[a-zA-Z0-9_\\-/:]*$"
   }
   # Note: 5 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
